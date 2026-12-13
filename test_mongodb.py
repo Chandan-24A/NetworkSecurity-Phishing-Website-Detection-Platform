@@ -7,5 +7,4 @@ try:
     client.close()
 
 except Exception as e:
-    raise Exception(
-        "The following error occurred: ", e)
+    raise Exception("The following error occurred: ", e)
