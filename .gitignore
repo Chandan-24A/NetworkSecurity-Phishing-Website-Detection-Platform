@@ -152,6 +152,10 @@ activemq-data/
 *.sage.py
 
 # Environments
+artifacts/
+artifact/
+Artifact/
+Artifacts/
 .env
 .envrc
 .venv
@@ -223,3 +227,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MLflow & Runtime Logs
+logs/
+mlruns/
+mlflow.db

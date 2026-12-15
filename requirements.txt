@@ -8,8 +8,10 @@ mlflow
 pyaml
 dagshub
 fastapi
-uvicorn
+uvicorn[standard]
 python-multipart
+pytest
+httpx
 
 
-##-e .
+-e .
